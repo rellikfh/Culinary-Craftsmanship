@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "3e6JWLGH2AkH1S63J3aUB"
+uri = "file://artifacts/mockup-sandbox/public/images/cutlery-hero.png"
+type = "image"
+title = "Hero shot of chef knife"
+
+[[generated]]
+id = "4M3X-UcbCUWp5R5dgOnqM"
+uri = "file://artifacts/mockup-sandbox/public/images/cutlery-steel.png"
+type = "image"
+title = "Macro close-up of forged steel"
+
+[[generated]]
+id = "udtNoB8eRR5TuJ09ogT2k"
+uri = "file://artifacts/mockup-sandbox/public/images/cutlery-paring.png"
+type = "image"
+title = "Paring knife on linen"
+
+[[generated]]
+id = "0PZh6hUW9AmfmAbpmPmne"
+uri = "file://artifacts/mockup-sandbox/public/images/cutlery-lifestyle.png"
+type = "image"
+title = "Chef slicing on walnut board"
+
+[[generated]]
+id = "PQOklu0SgpDQsWZ7zeAUm"
+uri = "file://artifacts/mockup-sandbox/public/images/cutlery-collection.png"
+type = "image"
+title = "Three knives overhead shot"
