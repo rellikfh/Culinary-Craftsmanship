@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 0.25rem;
+}
+
+/* Brand colour system — always dark */
+:root {
+  --background: 60 2% 11%;        /* #1C1C1A */
+  --foreground: 50 12% 91%;       /* #EBEAE5 */
+  --border: 50 5% 20%;
+  --input: 50 5% 25%;
+  --ring: 30 35% 48%;             /* #A67C52 bronze */
+
+  --primary: 30 35% 48%;          /* #A67C52 */
+  --primary-foreground: 60 2% 11%;
+
+  --secondary: 60 2% 15%;
+  --secondary-foreground: 50 12% 91%;
+
+  --muted: 60 2% 14%;
+  --muted-foreground: 50 8% 55%;
+
+  --accent: 30 35% 48%;
+  --accent-foreground: 60 2% 11%;
+
+  --destructive: 0 70% 50%;
+  --destructive-foreground: 0 0% 100%;
+
+  --card: 60 2% 13%;
+  --card-foreground: 50 12% 91%;
+
+  --popover: 60 2% 13%;
+  --popover-foreground: 50 12% 91%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #1C1C1A;
+    color: #EBEAE5;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+}
